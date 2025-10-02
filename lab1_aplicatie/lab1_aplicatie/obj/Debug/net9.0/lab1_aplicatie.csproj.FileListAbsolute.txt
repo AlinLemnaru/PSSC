@@ -1,0 +1,14 @@
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\bin\Debug\net9.0\lab1_aplicatie.exe
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\bin\Debug\net9.0\lab1_aplicatie.deps.json
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\bin\Debug\net9.0\lab1_aplicatie.runtimeconfig.json
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\bin\Debug\net9.0\lab1_aplicatie.dll
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\bin\Debug\net9.0\lab1_aplicatie.pdb
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.GeneratedMSBuildEditorConfig.editorconfig
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.AssemblyInfoInputs.cache
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.AssemblyInfo.cs
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.csproj.CoreCompileInputs.cache
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.dll
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\refint\lab1_aplicatie.dll
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.pdb
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\lab1_aplicatie.genruntimeconfig.cache
+D:\Facultate\IV_I\PSSC\Lab1\lab1_aplicatie\lab1_aplicatie\obj\Debug\net9.0\ref\lab1_aplicatie.dll
